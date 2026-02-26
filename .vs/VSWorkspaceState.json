@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Churn.API",
+    "\\Churn.API\\Controllers",
+    "\\Churn.API\\Models",
+    "\\Churn.API\\Services",
+    "\\MLModel",
+    "\\MLModel\\DataModels"
+  ],
+  "SelectedNode": "\\Churn.API\\Models",
+  "PreviewInSolutionExplorer": false
+}
